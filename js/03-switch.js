@@ -3,11 +3,12 @@
 // 2- ingresar dinero
 // 3- extraer dinero
 
-const opcion = prompt('Ingrea una opción:  1- consultar el saldo; 2- ingresar dinero; 3- extraer dinero')
+const opcion = prompt('Ingresa una opción:  1- consultar el saldo; 2- ingresar dinero; 3- extraer dinero')
 
 let saldo = 10000
 
 switch(opcion){
+    case 'saldo':
     case '1':
         alert('El saldo actual es $'+ saldo)
         break;
