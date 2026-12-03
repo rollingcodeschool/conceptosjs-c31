@@ -26,19 +26,28 @@ do{
 }while(condicion logica)
 
 */
-let intento = 1
- console.log(prueba)
-do{
-    var prueba = 'hola mundo'
-    console.log('Intento N '+ intento)
-    intento++ // intento = intento + 1
+
+// let intento = 1
+
+// do{
+//     console.log('Intento N '+ intento)
+//     intento++ // intento = intento + 1
    
-}while(intento <= 5)
+// }while(intento <= 5)
 
 
-console.log(intento)
+// console.log(intento)
 
-if(intento >= 5){
-    console.log('Bloqueamos momentaneamente tu cuenta ❌')
+// if(intento >= 5){
+//     console.log('Bloqueamos momentaneamente tu cuenta ❌')
+// }
+
+/* 
+for(inicializar una variable; condicion logica ; incrementar/decrementar la variable){
+    todas las lineas que queremos repetir
 }
+*/
 
+for(let bateria = 0 ; bateria <= 100 ; bateria++){
+    console.log(`Bateria cargada al ${bateria}%`)
+}
