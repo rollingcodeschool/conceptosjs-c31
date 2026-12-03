@@ -2,36 +2,38 @@
 // 1- consultar el saldo
 // 2- ingresar dinero
 // 3- extraer dinero
+ let saldo = 10000
 
-const opcion = prompt('Ingresa una opción:  1- consultar el saldo; 2- ingresar dinero; 3- extraer dinero')
+do{
+    const opcion = prompt('Ingresa una opción:  1- consultar el saldo; 2- ingresar dinero; 3- extraer dinero')
+    
+    switch(opcion){
+        case 'saldo':
+        case '1':
+            alert('El saldo actual es $'+ saldo)
+            break;
+        case '2':
+            const deposito = Number(prompt('Ingresa la cantidad a depositar'))
+    
+            //incrementar el saldo
+            saldo = saldo + deposito // saldo += deposito
+            alert(`Ingresaste $ ${deposito}. Tu saldo actual es $ ${saldo}`)
+            break;
+        case '3':
+            const extraer = Number(prompt('Ingresa el monto a extraer'))
+            //preguntar si el monto a extraer es menor o igual al saldo
+            if(extraer <= saldo){
+                saldo = saldo - extraer; // saldo -= extraer
+                alert(`Extrajiste $${extraer}. Tu saldo actual es $${saldo}`)
+            }else{
+                alert('❌ Saldo insuficiente')
+            }
+            break;
+        default:
+            alert('❌ Ingresaste una opción erronea')
+    }
 
-let saldo = 10000
-
-switch(opcion){
-    case 'saldo':
-    case '1':
-        alert('El saldo actual es $'+ saldo)
-        break;
-    case '2':
-        const deposito = Number(prompt('Ingresa la cantidad a depositar'))
-
-        //incrementar el saldo
-        saldo = saldo + deposito // saldo += deposito
-        alert(`Ingresaste $ ${deposito}. Tu saldo actual es $ ${saldo}`)
-        break;
-    case '3':
-        const extraer = Number(prompt('Ingresa el monto a extraer'))
-        //preguntar si el monto a extraer es menor o igual al saldo
-        if(extraer <= saldo){
-            saldo = saldo - extraer; // saldo -= extraer
-            alert(`Extrajiste $${extraer}. Tu saldo actual es $${saldo}`)
-        }else{
-            alert('❌ Saldo insuficiente')
-        }
-        break;
-    default:
-        alert('❌ Ingresaste una opción erronea')
-}
+}while(confirm('¿Quieres realizar otra operación?'))
 
 
 // if( opcion === '1'){
