@@ -48,6 +48,7 @@ for(inicializar una variable; condicion logica ; incrementar/decrementar la vari
 }
 */
 
-for(let bateria = 0 ; bateria <= 100 ; bateria++){
-    console.log(`Bateria cargada al ${bateria}%`)
+//bateria= bateria - 5 // bateria -= 5
+for(let bateria = 100 ; bateria > 0 ; bateria -= 5){
+    console.log(`Bateria al ${bateria}%`)
 }
