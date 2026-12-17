@@ -54,7 +54,19 @@ mostrarPeliculas('Agregamos una peli al final del array')
 peliculas.splice(3,0,'Intensamente 2')
 mostrarPeliculas('Agregamos una peli en la posición 3 del array')
 
+//borrar elementos del array
+peliculas.shift()
+mostrarPeliculas('Eliminamos la primer peli')
+peliculas.pop()
+mostrarPeliculas('Eliminamos la ultima peli')
+//peliculas.splice(3,1) //borramos el elemento de la posicion 3
+peliculas.splice(3,2) //borramos dos elementos desde la posicion 3
+//peliculas.splice(6) //borramos todos los elementos desde la posicion 6
+mostrarPeliculas('Eliminamos dos pelis del medio del array')
 
+//modificar un elemento del array
+peliculas[7] = 'Sonic'
+mostrarPeliculas('Modificamos la peli de la posición 7')
 
 //mando el html generado al documento
 pantalla.innerHTML += textoHTML;
