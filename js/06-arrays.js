@@ -70,3 +70,13 @@ mostrarPeliculas('Modificamos la peli de la posición 7')
 
 //mando el html generado al documento
 pantalla.innerHTML += textoHTML;
+
+
+//cargar dinamicamente el array de colores
+do{
+    const color = prompt('Ingresa un color')
+    colores.push(color)
+
+}while(confirm('¿Quieres cargar otro color?'))
+
+    console.log(colores)
