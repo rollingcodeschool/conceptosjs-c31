@@ -15,9 +15,11 @@ const pelicula = {
     duracion: '2h 45m',
     //metodos
     reproducir: function (){
-        console.log(`Reproduciendo ▶️`)
+        console.log(this)
+        console.log(`Reproduciendo la peli: ${this.nombre} ▶️`)
     },
     detener: ()=>{
+        console.log(this)
         console.log(`Detener pelicula ⏹️`)
     }
 }
@@ -50,6 +52,10 @@ textoHTML += `<p>Estado: ${ pelicula['estado'] }</p>`
 delete pelicula.estado
 textoHTML += `<p>Estado: ${ pelicula['estado'] }</p>`
 
+//usar o implementar los métodos de un objeto
+pelicula.reproducir()
+pelicula.detener()
 
+console.log(this)
 
 pantalla.innerHTML = textoHTML 
